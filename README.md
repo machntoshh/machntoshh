@@ -1,7 +1,7 @@
 ## Bem-vindo! Welcome! <br>
 
 **`QA Analyst, I code stuff occasionally`** <br><br>
-Cypress for web automations / API Testing / IA integration in my QA workflow <br>
+Playwright automations / API Testing / IA integration in my QA workflow <br>
 Studying for DevOps
 
 ---
