@@ -1,6 +1,6 @@
 ## Bem-vindo! Welcome! <br>
 
-**`QA Analyst, I code stuff occasionally`** <br><br>
+**`I code stuff occasionally`** <br><br>
 Playwright automations / API Testing / IA integration in my QA workflow <br>
 Studying for DevOps
 
