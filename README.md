@@ -1,8 +1,9 @@
 ## Bem-vindo! Welcome! <br>
 
 **`I code stuff occasionally`** <br><br>
+IT Analyst | Google Cybersecurity Certified <br>
 Playwright automations / API Testing / IA integration in my QA workflow <br>
-Studying for DevOps
+
 
 ---
 
