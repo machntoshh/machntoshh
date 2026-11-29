@@ -2,7 +2,7 @@
 
 **`I code stuff occasionally`** <br><br>
 IT Analyst | Google Cybersecurity Certified <br>
-Playwright automations / API Testing / IA integration in my QA workflow <br>
+Automations / API Testing / Access Control (IAM) / Linux / Networking <br>
 
 
 ---
